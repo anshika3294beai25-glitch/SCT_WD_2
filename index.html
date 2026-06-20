@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SkillCraft Stopwatch Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        Stopwatch Pro
+    </div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#stopwatch">Stopwatch</a></li>
+        <li><a href="#stats">Statistics</a></li>
+        <li><a href="#about">About</a></li>
+    </ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <h1>Track Every Second With Precision</h1>
+
+        <p>
+            Modern stopwatch application built using HTML,
+            CSS and JavaScript.
+        </p>
+
+        <a href="#stopwatch" class="hero-btn">
+            Try Stopwatch
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Stopwatch -->
+
+<section id="stopwatch" class="stopwatch-section">
+
+    <div class="container">
+
+        <h2>⏱ Stopwatch</h2>
+
+        <div class="display" id="display">
+            00:00:00:000
+        </div>
+
+        <div class="controls">
+
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+            <button id="lapBtn">Lap</button>
+
+        </div>
+
+        <div class="laps">
+
+            <h3>Lap Times</h3>
+
+            <ul id="lapList"></ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Stats -->
+
+<section id="stats" class="stats">
+
+    <h2>Live Statistics</h2>
+
+    <div class="stats-grid">
+
+        <div class="card">
+            <h3>Total Laps</h3>
+            <p id="totalLaps">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Latest Lap</h3>
+            <p id="latestLap">--</p>
+        </div>
+
+        <div class="card">
+            <h3>Status</h3>
+            <p id="status">Stopped</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="about">
+
+    <h2>About This Project</h2>
+
+    <p>
+        This stopwatch application was developed as part
+        of the SkillCraft Technology Internship Program.
+
+        It demonstrates JavaScript timing functions,
+        DOM manipulation, event handling and responsive UI design.
+    </p>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h3>SkillCraft Technology Internship Project</h3>
+
+    <p>
+        Designed & Developed by Anshika
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
